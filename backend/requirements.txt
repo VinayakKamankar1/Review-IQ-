@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+spacy
+transformers
+torch
+langdetect
+deep-translator
+pydantic
+setuptools

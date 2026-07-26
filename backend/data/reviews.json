@@ -1,0 +1,3818 @@
+[
+  {
+    "id": "44cbfebc-3dc8-48cb-95bb-fbf40fb4c8a1",
+    "timestamp": "2026-04-05T15:04:40.827030",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "8b70da54-ad05-42d8-a57c-02ea9cc56260",
+    "timestamp": "2026-04-05T15:04:43.305322",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "0c7d2c95-c709-4e61-82af-9de8c3f937dd",
+    "timestamp": "2026-04-05T15:04:45.576977",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "44433059-6326-41f9-86c5-a1bd942eb301",
+    "timestamp": "2026-04-05T15:04:47.904864",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "f0071a70-20dc-4a46-a223-683998c16318",
+    "timestamp": "2026-04-05T15:04:48.800703",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "a5431c42-beae-4efc-bb32-21f668b4dc16",
+    "timestamp": "2026-04-05T15:04:49.393297",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "3f67771a-5f61-4d5d-908a-11eb5e7f7196",
+    "timestamp": "2026-04-05T15:04:51.588646",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "ad370377-e66a-417c-91d4-bbd2f34a9273",
+    "timestamp": "2026-04-05T15:04:52.445228",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "fe29bf44-4485-4698-bdd1-550cd467ec25",
+    "timestamp": "2026-04-05T15:04:52.954226",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "9a89019f-6f6a-4f3d-a657-04cfe829c588",
+    "timestamp": "2026-04-05T15:04:54.942071",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "9f3fdfe3-7123-467c-bf0a-f210c4b32795",
+    "timestamp": "2026-04-05T15:04:55.902995",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "c6ab9682-4a98-4fc1-b556-7457950a9a87",
+    "timestamp": "2026-04-05T15:04:58.036312",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "49d3ac3e-0536-478a-affa-962a6564c42e",
+    "timestamp": "2026-04-05T15:04:59.355817",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "a6b97411-1649-49b7-9b3d-a2a35cc38fbf",
+    "timestamp": "2026-04-05T15:04:59.920198",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "b659ff9b-58c5-4b84-aa79-c18752bea31f",
+    "timestamp": "2026-04-05T15:05:00.524341",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "99eb0298-0e13-43a8-9cef-b1cb08df8e1a",
+    "timestamp": "2026-04-05T16:12:14.428438",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "7d06284a-f3b6-457e-b6b1-9edf76337ed2",
+    "timestamp": "2026-04-05T16:12:17.026510",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "d69ef17a-1c63-4f97-b60e-1b32a05256d2",
+    "timestamp": "2026-04-05T16:12:18.946864",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "0bf47aa3-c904-415e-bcc4-29eb0c724e46",
+    "timestamp": "2026-04-05T16:12:21.362480",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "0a9b6a33-1185-4926-99de-47cd2f67db84",
+    "timestamp": "2026-04-05T16:12:22.236200",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "ec489c81-6d81-4a78-8286-698505db8065",
+    "timestamp": "2026-04-05T16:12:22.945094",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "17c6eec9-0a51-4e66-b248-03d4328f5810",
+    "timestamp": "2026-04-05T16:12:24.771150",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "441e3f32-c314-4f18-b627-e8a88cf88ab0",
+    "timestamp": "2026-04-05T16:12:25.549738",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "bc81bb10-d578-42bf-8267-ebfd0c4fdeba",
+    "timestamp": "2026-04-05T16:12:26.115290",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "5ae241a6-dd68-490e-8501-c12580c4d78f",
+    "timestamp": "2026-04-05T16:12:26.687350",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "42f59c98-84de-4af2-812c-43d0c2ef4939",
+    "timestamp": "2026-04-05T16:12:27.597587",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "8bfd353b-6905-4cf2-9aa4-417e67a9a928",
+    "timestamp": "2026-04-05T16:12:29.786870",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "fc5c4f7b-29a5-44c1-8b4b-a3a7ab8a7f9d",
+    "timestamp": "2026-04-05T16:12:31.188904",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "b1709c46-2b59-4975-8f64-5f1a96d3be59",
+    "timestamp": "2026-04-05T16:12:31.780004",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "1a46bd5c-3d1e-4bce-85f7-3a78ff1081df",
+    "timestamp": "2026-04-05T16:12:32.381261",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "545cdc7f-9e96-450f-a701-416ba5be81bd",
+    "timestamp": "2026-04-05T16:13:25.614093",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "410fc9a4-1edc-4050-a13b-c928814f6db3",
+    "timestamp": "2026-04-05T16:13:28.683346",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "4ab04ca2-8694-4a4e-80c8-c43cc62efb30",
+    "timestamp": "2026-04-05T16:13:31.478545",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "99c6b65c-17df-430e-830e-6939bff93aeb",
+    "timestamp": "2026-04-05T16:13:34.473731",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "5322086b-f4a8-4994-93bf-43e77baebc22",
+    "timestamp": "2026-04-05T16:13:35.442858",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "c7d1adce-1e97-4287-8ba1-f40945804ae5",
+    "timestamp": "2026-04-05T16:13:36.075640",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "5545fb9d-1d72-4083-a5ca-801be0502d3b",
+    "timestamp": "2026-04-05T16:13:38.562481",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "cc77559e-6934-4663-a6ac-b1782a027569",
+    "timestamp": "2026-04-05T16:13:39.401491",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "bd5d6e3b-ae21-4921-9bdc-3acfbe359029",
+    "timestamp": "2026-04-05T16:13:39.955303",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "64074c76-ade7-4ae3-8773-942efa7363de",
+    "timestamp": "2026-04-05T16:13:40.511747",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "fe2704b2-adba-40c7-b19e-ca58e90bb96e",
+    "timestamp": "2026-04-05T16:13:41.751570",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "1d1e3781-8c00-4bf9-a55a-7af37b83af78",
+    "timestamp": "2026-04-05T16:13:43.942993",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "2e6162f7-f3bd-48ae-9c54-9016b8080297",
+    "timestamp": "2026-04-05T16:13:45.649993",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "34de3694-021e-4347-82a4-bf1fab106dfa",
+    "timestamp": "2026-04-05T16:13:46.334106",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "6a58dfa3-cbbd-4f9a-a486-f3c0daffee0b",
+    "timestamp": "2026-04-05T16:13:47.022569",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "ebefe253-339d-45e3-8fea-49ab9c6751c2",
+    "timestamp": "2026-04-05T16:14:18.792114",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "b4249dcf-9c7e-4ce6-b0ad-4b2df7c47679",
+    "timestamp": "2026-04-05T16:14:22.930225",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "902d6441-52bf-4f31-ab43-50b1327b42ed",
+    "timestamp": "2026-04-05T16:14:25.393871",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "5551a17d-4065-4d39-af98-0fdb4bbf6d70",
+    "timestamp": "2026-04-05T16:14:29.001658",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "86284357-9b01-4a77-b918-964499941a21",
+    "timestamp": "2026-04-05T16:14:30.595337",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "11c14dc9-ed25-4c35-b37f-e02a8fb0ac52",
+    "timestamp": "2026-04-05T16:14:31.309036",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "6d222622-0991-464b-9298-1989400dd3af",
+    "timestamp": "2026-04-05T16:14:34.144599",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "97fae042-2f2a-45a1-9460-e1b9396e8325",
+    "timestamp": "2026-04-05T16:14:35.158892",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "15551174-7897-4145-acf1-44b63a0f9d38",
+    "timestamp": "2026-04-05T16:14:35.767013",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "97a9eb6d-6b51-4194-828c-a29bee0ffc72",
+    "timestamp": "2026-04-05T16:14:36.423636",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "b67e3b75-c072-48f3-ba7b-324ebd120b62",
+    "timestamp": "2026-04-05T16:14:37.320004",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "4abde108-06cf-449c-914d-23efb735c186",
+    "timestamp": "2026-04-05T16:14:40.250653",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "7f81e70f-3dbd-46ef-99e2-3bb75bf4c004",
+    "timestamp": "2026-04-05T16:14:42.026673",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "09dc3bf5-819e-4134-8173-8edb3bd503e5",
+    "timestamp": "2026-04-05T16:14:42.580333",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "0ccacc7e-7eba-4057-ab1c-416f476b6f56",
+    "timestamp": "2026-04-05T16:14:43.199981",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "c83bf6ec-b418-4635-bc29-af7d1fd5db4f",
+    "timestamp": "2026-04-05T16:14:53.393019",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "61c62603-58bb-4301-a63b-1d6df79da7ff",
+    "timestamp": "2026-04-05T16:14:55.141379",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "9e3cd54e-ab2a-498f-bd2a-d7dd6241498f",
+    "timestamp": "2026-04-05T16:14:56.629329",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "32d12321-367b-49d9-b33f-0375056e1053",
+    "timestamp": "2026-04-05T16:14:58.522664",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "85f1b1f0-d4d7-4bc7-b939-fd15d4cd0388",
+    "timestamp": "2026-04-05T16:14:59.207424",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "f4b92e2c-c96d-4c4d-8274-6813b46b3378",
+    "timestamp": "2026-04-05T16:14:59.652490",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "ed0cb43d-bcb2-45c7-a836-e12fd35e4ca8",
+    "timestamp": "2026-04-05T16:15:01.031268",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "a256bf8b-1d5c-4c51-aa73-03126c362b1a",
+    "timestamp": "2026-04-05T16:15:01.636965",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "85b786c3-317e-4dfd-96cc-05db049afab6",
+    "timestamp": "2026-04-05T16:15:02.086528",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "37e1103b-4a6d-44e8-80e8-f675e00a4fe1",
+    "timestamp": "2026-04-05T16:15:02.517215",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "9b024f8d-7a49-4cc8-9d59-691d4bf29697",
+    "timestamp": "2026-04-05T16:15:03.146140",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "f81e8190-911a-4a44-82b9-7719c01cced7",
+    "timestamp": "2026-04-05T16:15:04.549705",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "ed822617-3456-453d-8a61-bcc33a13345e",
+    "timestamp": "2026-04-05T16:15:05.391275",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "88246380-492a-4e25-8871-37d97cc8d32b",
+    "timestamp": "2026-04-05T16:15:05.797426",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "5c9489af-d694-48f4-b1b5-2fa3ff30df11",
+    "timestamp": "2026-04-05T16:15:06.252169",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "97a96409-1a0b-42a9-8ae9-e030c31616c4",
+    "timestamp": "2026-04-05T16:26:42.628652",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "72f82bf8-46fc-4b17-b1a5-ff9a73975633",
+    "timestamp": "2026-04-05T16:26:43.237191",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "96028c83-f198-4a67-94a0-457cbb2afa06",
+    "timestamp": "2026-04-05T16:26:43.818706",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "da841b6e-c199-4bae-9e28-5123db6b93e6",
+    "timestamp": "2026-04-05T16:26:44.668132",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "b3b6e681-0c46-426a-8a40-d3289fe42a8d",
+    "timestamp": "2026-04-05T16:26:45.024172",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "f8f66cda-0dd9-44c2-b753-4636e76dfa3a",
+    "timestamp": "2026-04-05T16:26:45.492698",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "b36ee0be-e869-4d54-a56c-a883a9733193",
+    "timestamp": "2026-04-05T16:26:46.636539",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "f53aa02f-5056-40e5-bb7f-7904d96b27ef",
+    "timestamp": "2026-04-05T16:26:47.251220",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "a3949275-b015-43b0-8dda-080e94025204",
+    "timestamp": "2026-04-05T16:26:47.689191",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "a845c1d5-9d99-4e61-b791-08ca33039903",
+    "timestamp": "2026-04-05T16:26:48.127672",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "533573aa-460c-4020-a74c-4c52200a69f4",
+    "timestamp": "2026-04-05T16:26:48.765913",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "a8e404a8-97c9-432e-9a1a-b29a70b44110",
+    "timestamp": "2026-04-05T16:26:50.355821",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "20ffe272-c2a1-410c-856b-bc5e9d35fae9",
+    "timestamp": "2026-04-05T16:26:51.390379",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "8b62ac01-1a27-46f0-bb97-46aac5a4efa1",
+    "timestamp": "2026-04-05T16:26:51.890820",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "1c59dc92-e0ae-4cea-aa56-84c2a1997c66",
+    "timestamp": "2026-04-05T16:26:52.302310",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "40b6f234-3533-42cb-b458-2d7c393654bb",
+    "timestamp": "2026-04-05T16:27:21.093796",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "ee3d4afb-7ae9-43ff-a91a-7bdc69e76caa",
+    "timestamp": "2026-04-05T16:27:23.407021",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "3edbae26-fdfc-4e6e-8b3b-459e43f4b22a",
+    "timestamp": "2026-04-05T16:27:25.949374",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "0d0af704-9172-4abc-82c6-4e78830b5a9b",
+    "timestamp": "2026-04-05T16:27:27.869473",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "344618b0-4987-4077-9bf9-e172ce9dd303",
+    "timestamp": "2026-04-05T16:27:28.551780",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "822e71e4-92c4-4ca9-a40c-0b39b99ca589",
+    "timestamp": "2026-04-05T16:27:29.024785",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "c121d8d6-c16a-4073-8d25-83f6d2b6d8d4",
+    "timestamp": "2026-04-05T16:27:30.410356",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "c229a12f-0bfe-40be-a4dd-0ac144ea3c59",
+    "timestamp": "2026-04-05T16:27:31.153366",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "51465638-0c20-454b-ba50-2eb1bfdd929c",
+    "timestamp": "2026-04-05T16:27:31.476395",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "aba84dd9-7a34-496c-a240-42a6f05fb612",
+    "timestamp": "2026-04-05T16:27:31.962213",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "80a7dc91-5830-48c5-854c-5469b37b6f14",
+    "timestamp": "2026-04-05T16:27:32.496939",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "bcf11146-5064-4fb6-95c8-21b35f89d382",
+    "timestamp": "2026-04-05T16:27:34.068953",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "eda0bdda-5420-4cee-ac42-aa7578774476",
+    "timestamp": "2026-04-05T16:27:35.059587",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "8001825f-385e-4dd6-a1d6-2c8d0c775690",
+    "timestamp": "2026-04-05T16:27:35.542542",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "ac906731-7d5a-44c4-987e-fa432c75e628",
+    "timestamp": "2026-04-05T16:27:36.042335",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "361adcb1-d343-45fd-84f5-500d62adde57",
+    "timestamp": "2026-04-06T11:00:14.478892",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "efe50072-eb31-4455-8d7d-342a64e132c1",
+    "timestamp": "2026-04-06T11:00:15.585713",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "cb0a2a9d-1b26-408c-b9fa-4ac4538b1f58",
+    "timestamp": "2026-04-06T11:00:16.566907",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "80e8250d-5746-4487-a78d-7a62d101ee43",
+    "timestamp": "2026-04-06T11:00:19.143162",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "b2b93f3d-b9e3-4953-95e9-d7ff1bed3b65",
+    "timestamp": "2026-04-06T11:00:20.191475",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "72dee563-4b76-4835-aabc-0e4308a6437c",
+    "timestamp": "2026-04-06T11:00:20.933713",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "f9ac54bb-a46f-4178-a14c-307831a6c2b4",
+    "timestamp": "2026-04-06T11:00:24.137663",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "dc73b8ce-e525-4863-8eb0-6274e69aec69",
+    "timestamp": "2026-04-06T11:00:24.648648",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "d318a1ff-8d01-4f68-91d1-753c0b2b91fe",
+    "timestamp": "2026-04-06T11:00:24.868431",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "4e7a8b11-cfe3-4cf8-a941-ede83053d8ae",
+    "timestamp": "2026-04-06T11:00:25.072260",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "b4f71989-683e-42bd-ae1b-67de5cd73116",
+    "timestamp": "2026-04-06T11:00:25.353950",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "79bceebd-eb33-442a-9731-8cc3de4e3c2e",
+    "timestamp": "2026-04-06T11:00:25.985474",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "ee0023bc-5388-4316-a357-1c01f42d50b6",
+    "timestamp": "2026-04-06T11:00:26.377073",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "b4c0c093-518d-4e55-8731-29876eef8996",
+    "timestamp": "2026-04-06T11:00:26.600068",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "37a41cac-532c-4db4-a429-3ed3c41354a7",
+    "timestamp": "2026-04-06T11:00:26.790782",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "0bcf9a2e-a6d5-4f44-8e6f-fb4be57f5d4a",
+    "timestamp": "2026-04-06T11:20:40.095976",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "2d51e59e-065b-4b27-9995-301a8023ca8b",
+    "timestamp": "2026-04-06T11:20:42.280357",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "8ee41e55-7946-48d0-a142-5a152fa53c16",
+    "timestamp": "2026-04-06T11:20:44.176148",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "07bf6ac9-ea38-4382-b71a-4275405fa439",
+    "timestamp": "2026-04-06T11:20:46.692387",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "9c49dec1-ad9f-4ece-8475-d7de8d578f84",
+    "timestamp": "2026-04-06T11:20:47.153472",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "b1baca16-8cef-407d-83a2-c9dc255913e6",
+    "timestamp": "2026-04-06T11:20:47.708800",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "a4352e02-1925-4414-aecb-6c3dab3e0950",
+    "timestamp": "2026-04-06T11:20:49.312325",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "c8d2d206-841c-42d6-bd73-23030fb11611",
+    "timestamp": "2026-04-06T11:20:49.598425",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "21dccccc-0923-4e49-8d4a-3756342b9aa2",
+    "timestamp": "2026-04-06T11:20:49.798589",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "1ea4f149-9e09-46f7-b260-3d86ff25d54a",
+    "timestamp": "2026-04-06T11:20:50.101375",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "5b314706-9ec6-404e-a28a-3bd812dafca1",
+    "timestamp": "2026-04-06T11:20:50.843729",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "0d7973f7-c5bd-457d-be62-326275b1a297",
+    "timestamp": "2026-04-06T11:20:52.697311",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "141768e9-93cb-4a28-9535-8a7aeff5e237",
+    "timestamp": "2026-04-06T11:20:53.337336",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "e26c0688-c853-4446-9eaa-23a0d0479934",
+    "timestamp": "2026-04-06T11:20:53.893767",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "2d24615a-e6b3-4246-9e9a-0eec2adb6d7b",
+    "timestamp": "2026-04-06T11:20:54.453458",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "61e475ed-b530-4fc2-9f44-f06f8b277ca5",
+    "timestamp": "2026-04-06T11:21:30.632831",
+    "source": "upload",
+    "original_text": "I recently purchased this product after reading several reviews online, and while the design looks quite appealing and modern, I found that the actual performance does not consistently match the expectations set by the advertisements and user feedback.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9997,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "4d508d69-26f8-4b86-9d71-a4fdc3d521e3",
+    "timestamp": "2026-04-06T11:21:32.823008",
+    "source": "upload",
+    "original_text": "During my experience using this application over the past few weeks, I noticed that although the interface is clean and easy to navigate, there are occasional delays and glitches that slightly reduce the overall efficiency of the workflow.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9992,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "1efb9f47-d781-4c7d-a1ba-b6526ff7529c",
+    "timestamp": "2026-04-06T11:21:34.747121",
+    "source": "upload",
+    "original_text": "The service provided by the company seemed promising at first, but as time went on, I realized that the response time from customer support varied significantly depending on the complexity of the issue being reported.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9467,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "d9cc0ab9-05a5-417b-b2e9-61a37ca77103",
+    "timestamp": "2026-04-06T11:21:37.172251",
+    "source": "upload",
+    "original_text": "After using the device continuously for several days, I observed that the battery life fluctuates depending on the intensity of usage, which makes it somewhat difficult to rely on it for long uninterrupted sessions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "008fd0ff-2aa9-4181-9020-c6e7190fdc84",
+    "timestamp": "2026-04-06T11:21:37.951558",
+    "source": "upload",
+    "original_text": "While the packaging and initial presentation of the product create a strong first impression, the durability of the materials used becomes questionable after extended usage in real-world conditions.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "0ed10828-87ce-4c6c-8d5f-eaf9399d4517",
+    "timestamp": "2026-04-06T11:21:38.521482",
+    "source": "upload",
+    "original_text": "In comparison to other alternatives available in the market, this particular solution offers a unique set of features, but it also introduces certain limitations that may not be suitable for every type of user.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.999,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "17eea214-ff48-45b2-a051-35bfb4a96e6a",
+    "timestamp": "2026-04-06T11:21:40.355130",
+    "source": "upload",
+    "original_text": "The overall experience of interacting with the platform depends heavily on the user’s expectations, as some features perform exceptionally well while others require further improvement and optimization.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7885,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "a2042d30-7a77-45e2-b2de-09d6731b9e82",
+    "timestamp": "2026-04-06T11:21:41.121182",
+    "source": "upload",
+    "original_text": "Although the price point may seem reasonable when considering the list of features provided, the long-term value of the product becomes clearer only after consistent and prolonged use.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9964,
+    "aspects": [
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "bc97038c-a04d-488a-8ec5-3264f4dade8e",
+    "timestamp": "2026-04-06T11:21:41.380541",
+    "source": "upload",
+    "original_text": "The installation process was relatively straightforward, but there were a few steps that required additional clarification, especially for users who are not familiar with technical configurations.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9947,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "9afe0536-aecd-4b37-a615-b565a5b46fd0",
+    "timestamp": "2026-04-06T11:21:41.638697",
+    "source": "upload",
+    "original_text": "From a usability perspective, the system demonstrates a balance between functionality and complexity, but achieving full efficiency may require a certain level of familiarity with its advanced options.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.7444,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "ce7220aa-4b77-4d50-aa93-36d361124687",
+    "timestamp": "2026-04-06T11:21:42.328521",
+    "source": "upload",
+    "original_text": "The design aesthetics of the product contribute positively to its appeal, yet the internal performance metrics do not always align with the expectations created by its external appearance.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9814,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "7ad6b307-cbfd-4977-a50a-3c9f88f4d807",
+    "timestamp": "2026-04-06T11:21:44.202418",
+    "source": "upload",
+    "original_text": "As I continued to explore the different features offered by the software, I found that some tools are highly intuitive while others demand a deeper understanding before they can be effectively utilized.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9917,
+    "aspects": [
+      {
+        "aspect": "quality",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "price",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "service",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "delivery",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "negative"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "1e6ad700-ac9a-4f70-a7c3-e9039faffeb0",
+    "timestamp": "2026-04-06T11:21:44.765658",
+    "source": "upload",
+    "original_text": "The responsiveness of the system under varying workloads provides insight into its scalability, which is an important factor for users who intend to rely on it for more demanding tasks.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9991,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      },
+      {
+        "aspect": "performance",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "bf4c1e01-ec3f-4859-b6ba-22d1d48b71cc",
+    "timestamp": "2026-04-06T11:21:45.021568",
+    "source": "upload",
+    "original_text": "Even though the product includes several innovative functionalities, there are moments when its execution feels inconsistent, especially when handling complex operations or multitasking scenarios.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "negative",
+    "confidence": 0.9968,
+    "aspects": [
+      {
+        "aspect": "general",
+        "sentiment": "negative"
+      }
+    ]
+  },
+  {
+    "id": "e7d3ce48-290f-4ae2-a034-f45a8d7e0dbc",
+    "timestamp": "2026-04-06T11:21:45.276331",
+    "source": "upload",
+    "original_text": "Over time, the overall perception of the product evolves as users become more familiar with its strengths and limitations, highlighting the importance of continuous updates and improvements.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9989,
+    "aspects": [
+      {
+        "aspect": "usability",
+        "sentiment": "positive"
+      }
+    ]
+  },
+  {
+    "id": "b43a2521-9cd9-46bf-a2e8-aa0480498652",
+    "timestamp": "2026-04-07T06:50:30.776987",
+    "source": "text",
+    "original_text": "Robin Hood is a legendary heroic outlaw originally depicted in English folklore and subsequently featured in literature, theatre, and cinema. According to legend, he was a highly skilled archer and swordsman.[1] In some versions of the legend, he is depicted as being of noble birth, and in modern retellings he is sometimes depicted as having fought in the Crusades before returning to England to find his lands taken by the Sheriff of Nottingham. In the oldest known versions, he is instead a member of the yeoman class. He is traditionally depicted dressed in Lincoln green. Today, he is most closely associated with his stance of \"robbing the rich to give to the poor\".\n\nThrough retellings, additions, and variations, a body of familiar characters associated with Robin Hood has been created. These include his lover, Maid Marian; his band of outlaws, the Merry Men; and his chief opponent, the Sheriff of Nottingham. The Sheriff is often depicted as assisting Prince John in usurping the rightful but absent King Richard, to whom Robin Hood remains loyal. He became a popular folk figure in the Late Middle Ages, and his partisanship of the common people and opposition to the Sheriff are some of the earliest-recorded features of the legend, whereas his political interests and setting during the Angevin era developed in later centuries. The earliest known ballads featuring him are from the 15th century.",
+    "translated_text": null,
+    "language": "en",
+    "sentiment": "positive",
+    "confidence": 0.9586,
+    "aspects": [
+      {
+        "aspect": "delivery",
+        "sentiment": "positive"
+      }
+    ]
+  }
+]

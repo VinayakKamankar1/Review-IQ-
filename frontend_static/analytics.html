@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Analytics — ReviewIQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/base.css"/>
+  <link rel="stylesheet" href="css/components.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="bg-orbs" aria-hidden="true">
+  <div class="orb o1"></div><div class="orb o2"></div>
+  <div class="orb o3"></div><div class="orb o4"></div>
+</div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sb-brand">
+    <div class="sb-logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+    <div><div class="sb-name">ReviewIQ</div><div class="sb-tag">Intelligence Dashboard</div></div>
+  </div>
+  <nav class="sb-nav">
+    <div class="sb-sec">Main</div>
+    <a class="nav-item" data-page="dashboard" href="dashboard.html"><span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><span>Dashboard</span></a>
+    <a class="nav-item" data-page="reviews" href="reviews.html"><span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span>Reviews</span></a>
+    <div class="sb-sec" style="margin-top:10px">Analysis</div>
+    <a class="nav-item" data-page="insights" href="insights.html"><span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span><span>AI Insights</span></a>
+    <a class="nav-item" data-page="analytics" href="analytics.html"><span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><span>Analytics</span></a>
+    <a class="nav-item" data-page="languages" href="languages.html"><span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Languages</span></a>
+    <a class="nav-item" data-page="translator" href="translator.html"><span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8l6 6"/><path d="M4 14l6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="M22 22l-5-10-5 10"/><path d="M14 18h6"/></svg></span><span>Translator</span></a>
+  </nav>
+  <div class="sb-footer">
+    <div class="api-pill"><span class="api-dot" id="apiDot"></span><span id="apiStatus">Connecting…</span></div>
+    <div class="sb-ver">v2.0 · JSON Storage</div>
+  </div>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <div class="tb-left">
+      <button class="tb-menu" id="menuBtn" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      <div class="tb-crumb"><span class="crumb-root">ReviewIQ</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg><span class="crumb-page">Analytics</span></div>
+    </div>
+    <div class="tb-right">
+      <button class="tb-icon-btn" id="refreshBtn" title="Refresh"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></button>
+      <div class="tb-avatar">RI</div>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="ph-row">
+      <div><h1 class="ph-title">Deep <span class="ph-grad">Analytics</span></h1><p class="ph-sub">Full metric breakdown and pattern analysis</p></div>
+    </div>
+
+    <!-- Summary stat row -->
+    <div class="stats-grid" style="margin-bottom:20px">
+      <div class="stat-card sc-violet" data-tilt>
+        <div class="sc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+        <div class="sc-body"><div class="sc-label">Total</div><div class="sc-val" id="aTotal">0</div><div class="sc-sub">reviews</div></div>
+        <div class="sc-glow"></div>
+      </div>
+      <div class="stat-card sc-emerald" data-tilt>
+        <div class="sc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="sc-body"><div class="sc-label">Positive Rate</div><div class="sc-val" id="aPosRate">—</div><div class="sc-sub" id="aPosAbs">0 reviews</div></div>
+        <div class="sc-glow"></div>
+      </div>
+      <div class="stat-card sc-rose" data-tilt>
+        <div class="sc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+        <div class="sc-body"><div class="sc-label">Negative Rate</div><div class="sc-val" id="aNegRate">—</div><div class="sc-sub" id="aNegAbs">0 reviews</div></div>
+        <div class="sc-glow"></div>
+      </div>
+      <div class="stat-card sc-cyan" data-tilt>
+        <div class="sc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+        <div class="sc-body"><div class="sc-label">Languages</div><div class="sc-val" id="aLangs">0</div><div class="sc-sub">detected</div></div>
+        <div class="sc-glow"></div>
+      </div>
+    </div>
+
+    <!-- Full trend -->
+    <div class="card" style="margin-bottom:16px">
+      <div class="card-hdr"><div class="card-title"><span class="ci ci-emerald"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span><h3>Full Sentiment Trend</h3></div></div>
+      <div class="chart-box-tall"><canvas id="cLine"></canvas></div>
+    </div>
+
+    <!-- Pie + Radar -->
+    <div class="charts-2">
+      <div class="card chart-card">
+        <div class="card-hdr"><div class="card-title"><span class="ci ci-pink"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg></span><h3>Sentiment Ratio</h3></div></div>
+        <div class="chart-box"><canvas id="cPie"></canvas></div>
+      </div>
+      <div class="card chart-card">
+        <div class="card-hdr"><div class="card-title"><span class="ci ci-cyan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg></span><h3>Aspect Radar</h3></div></div>
+        <div class="chart-box"><canvas id="cRadar"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Bar chart full width -->
+    <div class="card">
+      <div class="card-hdr"><div class="card-title"><span class="ci ci-amber"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><h3>Aspect Breakdown</h3></div></div>
+      <div class="chart-box"><canvas id="cBar"></canvas></div>
+    </div>
+  </main>
+</div>
+
+<div id="toasts" class="toast-wrap"></div>
+<div id="overlay" class="overlay hidden"><div class="overlay-box"><div class="spin-ring"></div><p id="overlayTxt">Loading…</p></div></div>
+
+<script src="js/api.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/analytics.js"></script>
+</body>
+</html>

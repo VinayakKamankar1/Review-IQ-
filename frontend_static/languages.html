@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Languages — ReviewIQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/base.css"/>
+  <link rel="stylesheet" href="css/components.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="bg-orbs" aria-hidden="true">
+  <div class="orb o1"></div><div class="orb o2"></div>
+  <div class="orb o3"></div><div class="orb o4"></div>
+</div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <div class="sb-brand">
+    <div class="sb-logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+    <div><div class="sb-name">ReviewIQ</div><div class="sb-tag">Intelligence Dashboard</div></div>
+  </div>
+  <nav class="sb-nav">
+    <div class="sb-sec">Main</div>
+    <a class="nav-item" data-page="dashboard" href="dashboard.html">
+      <span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span>
+      <span>Dashboard</span>
+    </a>
+    <a class="nav-item" data-page="reviews" href="reviews.html">
+      <span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+      <span>Reviews</span>
+    </a>
+    <div class="sb-sec" style="margin-top:10px">Analysis</div>
+    <a class="nav-item" data-page="insights" href="insights.html">
+      <span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+      <span>AI Insights</span>
+    </a>
+    <a class="nav-item" data-page="analytics" href="analytics.html">
+      <span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span>
+      <span>Analytics</span>
+    </a>
+    <a class="nav-item" data-page="languages" href="languages.html">
+      <span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+      <span>Languages</span>
+    </a>
+    <a class="nav-item" data-page="translator" href="translator.html">
+      <span class="ni"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8l6 6"/><path d="M4 14l6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="M22 22l-5-10-5 10"/><path d="M14 18h6"/></svg></span>
+      <span>Translator</span>
+    </a>
+  </nav>
+  <div class="sb-footer">
+    <div class="api-pill"><span class="api-dot" id="apiDot"></span><span id="apiStatus">Connecting…</span></div>
+    <div class="sb-ver">v2.0 · JSON Storage</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<div class="main">
+  <header class="topbar">
+    <div class="tb-left">
+      <button class="tb-menu" id="menuBtn" aria-label="Menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <div class="tb-crumb">
+        <span class="crumb-root">ReviewIQ</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        <span class="crumb-page" id="crumbPage">Languages</span>
+      </div>
+    </div>
+    <div class="tb-right">
+      <button class="tb-icon-btn" id="refreshBtn" title="Refresh">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+      </button>
+      <div class="tb-avatar">RI</div>
+    </div>
+  </header>
+
+  <main class="content" id="mainContent">
+
+    <!-- ── OVERVIEW VIEW ─────────────────── -->
+    <div id="viewOverview">
+      <div class="ph-row">
+        <div>
+          <h1 class="ph-title">Multilingual <span class="ph-grad">Reviews</span></h1>
+          <p class="ph-sub">Reviews grouped by detected language — click a language to explore</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span class="pill-count" id="totalLangs">0 languages</span>
+          <span class="pill-count" id="totalReviews">0 reviews</span>
+        </div>
+      </div>
+
+      <!-- Summary stat cards -->
+      <div class="stats-grid" id="summaryStats" style="margin-bottom:20px"></div>
+
+      <!-- Language hero cards -->
+      <div class="lang-hero-grid" id="langGrid"></div>
+
+      <!-- Distribution chart -->
+      <div class="charts-2">
+        <div class="card chart-card">
+          <div class="card-hdr">
+            <div class="card-title">
+              <span class="ci ci-violet"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <h3>Language Distribution</h3>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="cLangDist"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <div class="card-hdr">
+            <div class="card-title">
+              <span class="ci ci-pink"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg></span>
+              <h3>Sentiment by Language</h3>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="cLangSent"></canvas></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── DETAIL VIEW ───────────────────── -->
+    <div id="viewDetail" style="display:none">
+      <button class="lang-back-btn" id="backBtn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        Back to all languages
+      </button>
+
+      <!-- Language header -->
+      <div class="lang-detail-header" id="detailHeader"></div>
+
+      <!-- Charts row -->
+      <div class="charts-2" style="margin-bottom:16px">
+        <div class="card chart-card">
+          <div class="card-hdr"><div class="card-title"><span class="ci ci-pink"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg></span><h3>Sentiment Distribution</h3></div></div>
+          <div class="chart-box"><canvas id="cDetailPie"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <div class="card-hdr"><div class="card-title"><span class="ci ci-cyan"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><h3>Aspect Breakdown</h3></div></div>
+          <div class="chart-box"><canvas id="cDetailBar"></canvas></div>
+        </div>
+      </div>
+
+      <!-- Reviews table for this language -->
+      <div class="card">
+        <div class="card-hdr">
+          <div class="card-title">
+            <span class="ci ci-orange"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+            <h3 id="detailTableTitle">Reviews</h3>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px">
+            <label class="trans-toggle">
+              <input type="checkbox" id="showTranslation" checked/>
+              Show translation
+            </label>
+            <div class="chips" id="detailFilterChips">
+              <button class="chip active" data-f="all">All</button>
+              <button class="chip chip-pos" data-f="positive">Positive</button>
+              <button class="chip chip-neg" data-f="negative">Negative</button>
+              <button class="chip chip-neu" data-f="neutral">Neutral</button>
+            </div>
+            <span class="result-ct" id="detailCount"></span>
+          </div>
+        </div>
+        <div id="detailTable"></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div id="toasts" class="toast-wrap"></div>
+<div id="overlay" class="overlay hidden"><div class="overlay-box"><div class="spin-ring"></div><p id="overlayTxt">Loading…</p></div></div>
+
+<script src="js/api.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/languages.js"></script>
+</body>
+</html>
