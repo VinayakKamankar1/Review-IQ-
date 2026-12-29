@@ -27,7 +27,7 @@ ReviewIQ is a complete customer sentiment intelligence system that lets you:
 - **Upload** bulk datasets (CSV / TXT / JSON) and get instant analysis
 - **Visualize** sentiment trends, aspect breakdowns, and language distributions
 - **Download** professional PDF reports of individual or bulk analysis results
-- **Manage** your account with a full authentication system
+ 
 
 All data is stored in JSON files — no database setup required.
 
